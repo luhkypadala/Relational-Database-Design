@@ -1,0 +1,737 @@
+﻿TA_ID,TA_FName,TA_LName,Level,Email
+1,Patrick,Aabram,UG,paabram@usf.edu
+2,Zyad,Abd-Elrahman,UG,zabdelrahman@usf.edu
+3,Marwan,Abdelwahab,UG,abdelwahab2@usf.edu
+4,Gera,Abdullah,UG,
+5,Otabek,Abduraufov,G,
+6,Otabek,Abduraufov,UG,
+7,Hoorad,Abootalebi,G,abootalebi@usf.edu
+8,Soumya,Abraham,UG,
+9,Muhannad,Abu Shanab,G,
+10,Reeshav,Acharya,G,reeshav@usf.edu
+11,Niharika,Adari,G,
+12,Jyothik,Addala,UG,jaddala@usf.edu
+13,Muhammed,Ademola,UG,
+14,Ademilola,Aderibigbe,G,
+15,Tahmid,Admed,G,
+16,Rupal,Agarwal,G,
+17,Rupal,Agarwal,UG,
+18,Parvaneh,Aghajani,G,
+19,Parvaneh,Aghajani,UG,
+20,Saeed,Aghapour,G,
+21,Saeed,Aghapour,UG,
+22,Saeed,Aghapur,G,
+23,Ben,Ahed,UG,
+24,Mohammad,Ahmadi,G,
+25,Kasra,Ahmadi,G,
+26,Kasra,Ahmadi,UG,
+27,Samir,Ahmed,G,
+28,Ahmed,Ahmed,G,
+29,Tahmid,Ahmed,UG,
+30,Ben,Ahmed,UG,
+31,Wahab,Ahsam,G,
+32,Espino,Ajith,G,
+33,Maksud,Akramov,UG,makramov@usf.edu
+34,Mobasshira,Akter Urmi,G,mobasshiraakter@usf.edu
+35,Faayed,Al Faisal,G,
+36,Abdullah,Al Monsur,G,
+37,Anisha,Alabi,G,
+38,Mahabubul,Alam,UG,
+39,Organization,Alfredo Fernandez,G,
+40,Sadiq,Ali,G,
+41,Sadiq,Ali,UG,
+42,Arianna,Ali,UG,
+43,Stephen,Ali,UG,
+44,Dariya,Alibi,G,
+45,Omar,Alkhawaldeh,UG,
+46,Emanuel,Alkhawaldeh,UG,
+47,Nathan,Allen,UG,
+48,Ikenna,Amaefuna,G,
+49,Theophilus,Amaefuna,G,ikennaamaefuna@usf.edu
+50,Neda,Amirirad,G,
+51,Alabi,Anisha,G,
+52,Anika,Anjum,G,anikaanjum@usf.edu
+53,Structures,Anthony,G,
+54,Hossain,Anthony,G,
+55,Engineering,Aoun Ashraf,G,
+56,Rifat,Ara Proma,G,
+57,Gunes,Arici,UG,arici@usf.edu
+58,Nikhil,Aryal,G,nikhilaryal@usf.edu
+59,Madhav,Aryal,G,madhavaryal@usf.edu
+60,Abdullah,as Sami,G,sami20@usf.edu
+61,Aoun,Ashraf,UG,
+62,Amir,Aslamov,G,
+63,Amir,Aslamov,UG,
+64,Ali,Aslanbayli,G,
+65,Ali,Aslanbayli,UG,
+66,Process,Automation,G,
+67,Moyosoreoluwa,Ayoade,UG,
+68,Fnu,Ayush,UG,ayush280@usf.edu
+69,Nafis,Azad,G,nafisazad@usf.edu
+70,Won,Bae,G,
+71,Won,Bae,UG,
+72,Sudharshan,Balaji,G,
+73,Suyog,Bam,UG,bams@usf.edu
+74,Suyong,Bam,UG,bams@usf.edu
+75,Kritan,Banstola,G,kbanstola@usf.edu
+76,Development,Barath Dandu,G,
+77,ML,Bardia Nadimi,G,
+78,Kaoutar,Ben Ahmed,G,
+79,Quinn,Berichon,UG,qberichon@usf.edu
+80,Rajas,Bhate,G,
+81,Tanvir,Bhuiyan,G,
+82,Languages,Bianca Dehann,G,
+83,Onur,Bilgin,G,
+84,Onur,Bilgin,UG,
+85,Ismarie,Birriel,G,
+86,Ismarie,Birriel,UG,
+87,Reddy,Bobbala,G,
+88,Mounika,Boggavarapu,G,
+89,Nitesh,Bommisetty,G,
+90,Mohamed,Bouzayene,G,
+91,Susmitha,Boyidapu,G,
+92,Susmitha,Boyidapu,UG,
+93,Sushmitha,Boyidapu,G,
+94,Taofeek,Braimoh,G,
+95,Alec,Braynan,G,
+96,Alec,Braynen,G,alecbraynen@usf.edu
+97,Kayley,Burinski,UG,
+98,Ashley,Burinski,G,
+99,Ashley,Burinski,UG,
+100,Xianqi,Cao,G,cao110@usf.edu
+101,Ryan,Carbone,G,
+102,TBARyan,Carbone,G,
+103,Kalyan,Castro,UG,kalyan34@usf.edu
+104,Meghna,Chaudhary,G,meghna1@usf.edu
+105,Meghna,Chaudhury,G,
+106,Tianze,Chen,G,
+107,Tianze,Chen,UG,
+108,Zhenyi,Chen,G,
+109,Zhenyi,Chen,UG,
+110,Yixi,Chen,G,yixi@usf.edu
+111,Zhenyi ,Chen,G,
+112,Kok,Cheng Tan,G,kokcheng@usf.edu
+113,Venkata,Cherukuri,G,venkatarahulc@usf.edu
+114,Development,Chi Zhang,G,
+115,Engineering,Chi Zhang,G,
+116,Param,Chokshi,UG,
+117,Raiyan,Choudhury,UG,
+118,Zaber,Choudhury,UG,
+119,Hanz,Chua,UG,
+120,Joseph,Cittadino,UG,
+121,Joseph,Citttadino,UG,
+122,Mc,Cofie,G,
+123,Mc,Cofie,UG,
+124,Thomas,Connoly,UG,
+125,Yuwen,Cui,G,
+126,Kejvi,Cupa,G,
+127,Kejvi,Cupa,UG,
+128,Robinson,Czajkowski,G,
+129,Caio,Da Silva,G,
+130,Keerthana,Dabbara,G,
+131,Keerthana,Dabbara,UG,
+132,Barath,Dandu,UG,
+133,Nhan,Dang,UG,
+134,Phuong,Dang,G,
+135,Phuong,Dang,UG,
+136,Saleh,Darzi,G,
+137,Saleh,Darzi,UG,
+138,Saleh ,Darzi,G,
+139,Shrabon,Das,G,
+140,Shrabon,Das,UG,
+141,Shrestha,Datta,G,nithishreddygade@usf.edu
+142,Joshua,De,UG,
+143,Bianca,De Haan,G,
+144,Brianna,Deaubler,UG,bdeaubler@usf.edu
+145,Sreten,Dedic,G,
+146,Sreten,Dedic,UG,
+147,Bianca,Dehaan,G,
+148,Bianca,Dehaan,UG,
+149,Bianca,Dehann,UG,
+150,Kevin,Dennis,G,
+151,Dean,Diasti,G,
+152,Dean,Diasti,UG,
+153,Steven,Diaz,G,
+154,Steven,Diaz,UG,
+155,Ricardo,Digiovanni,UG,
+156,Md,Dilshadur Rahman,G,
+157,Albert,Dinkins,G,
+158,Albert,Dinkins,UG,
+159,Ricardo,Diogiovanni,G,ricardod@usf.edu
+160,Tam,Do,G,
+161,Tam,Do,UG,tamdo@usf.edu
+162,Khanh,Dong,G,
+163,Khanh,Dong,UG,
+164,Bhavana,Doppalapudi,G,
+165,Bhavana,Doppalapudi,UG,
+166,Eth,Drelles,G,
+167,Eth,Drelles,UG,
+168,Sydney,Driscol,UG,
+169,Aanthoni,Dsouza,UG,adsouza34@usf.edu
+170,Eleanor,Duffey,UG,
+171,Phaneshwar,Dundigalla,G,phaneshwar@usf.edu
+172,Phaneswar,Dundigalla,G,phaneshwar@usf.edu
+173,Khanh,Duong,UG,duong3@usf.edu
+174,Mohamed,Ebraheem,G,
+175,Inas,El Ouazguiti,G,
+176,Inas,El Ouazguiti,UG,
+177,Anis,Elebiary,G,
+178,Anis,Elebiary,UG,
+179,Alexander,Eley,UG,aeley@usf.edu
+180,Mohamed,Elwaei,UG,maelwaei@usf.edu
+181,Mohammed,Elwaei,UG,
+182,Jardel,Emile,UG,
+183,Rvrs,Eng,G,
+184,Amanuel,Ergogo,G,aergogo@usf.edu
+185,Daniel,Escolana,G,
+186,Molud,Esmaili,G,
+187,Molud,Esmali,G,
+188,Molud,Esmali,UG,
+189,Aldo,Espino,G,
+190,Aldo,Espino,UG,
+191,Chantal,Espinosa,UG,
+192,Computing,Essentials,G,
+193,Structures,Essentials,G,
+194,Chibuike,Ezeokoli,G,
+195,Al,Faisal Faayed,G,faayedal@usf.edu
+196,Arslan,Farrokhi,UG,
+197,Arsalan,Farrokhi,UG,
+198,Sophia,Fasano,G,
+199,Sophia,Fasano,UG,fasanos@usf.edu
+200,Mateus,Fernandes,G,
+201,Mateus,Fernandes,UG,
+202,Alfredo,Fernandez,G,
+203,Alfredo,Fernandez,UG,
+204,Nikolai,Fetisov,G,
+205,Nikolai,Fetisov,UG,
+206,Lindsay,Fields,UG,
+207,Nourivandi,Fiorella,UG,
+208,Mackenzie,Freel,UG,mfreel@usf.edu
+209,Ricardo,Frumento,G,
+210,Ricardo,Frumento,UG,
+211,Development,Gabriel Laverghetta,G,
+212,Min,Gahramanova,G,
+213,Min,Gahramanova,UG,
+214,Amina,Gahramanova,UG,
+215,Lopez,Garrido,UG,
+216,Computational,Geometry,G,
+217,Parush,Gera,G,
+218,Parush,Gera,UG,
+219,Sedghi,Ghadikolaei,G,
+220,Sebastien,Ghent,UG,ghs1@usf.edu
+221,Seastien,Ghent,UG,
+222,Ahmed,Ghoneim,G,ahmedghoneim@usf.edu
+223,Nighojkar,Gil,UG,
+224,Benjamin,Gipalo,G,bgipalo@usf.edu
+225,Dylan,Girrens,G,dylangirrens@usf.edu
+226,Antonio,Gonzalez,UG,
+227,Lawter,Gourlay,UG,
+228,Stuti,Goyal,UG,goyal13@usf.edu
+229,Alec,Grassmyer,G,
+230,Laureano,Griffin,G,
+231,Laureano,Griffin,UG,
+232,Yuhao,Guo,G,yuhaog@usf.edu
+233,Ankrit,Gupta,G,ankritgupta@usf.edu
+234,Anubhav,Gupta,UG,anubhavgupta@usf.edu
+235,Kamilla,Gurbanzade,UG,kgurbanzade@usf.edu
+236,Francis,Hahn,G,
+237,Francis,Hahn,UG,
+238,Chance ,Hamilton,G,
+239,Chance,Hamilton,G,
+240,Chance,Hamilton,UG,
+241,Xiao,Han,UG,
+242,Andrew,Harig,UG,
+243,Al,Harrasi,UG,
+244,Md,Hasin Akhyear,G,
+245,Md,Hasin Khan,G,mdhasink@usf.edu
+246,Sabrina,Hassan Moon,G,
+247,Jackie,Hausmann,G,
+248,Zach,Hinnen,G,
+249,Zach,Hinnen,UG,
+250,Zachary,Hinnen,G,
+251,Cupa,Hitesh,UG,
+252,Tran,Ho,UG,
+253,Kayla,Homatas,G,homatask@usf.edu
+254,Kayla,Homatas,UG,
+255,An,Hong Pham,UG,anhongpham@usf.edu
+256,Imran,Hossain,G,
+257,Imran,Hossain,UG,
+258,Jefferson,Hovey,UG,
+259,Chengbin,Hu,UG,
+260,Sophia,Husain,G,
+261,Sophia,Husain,UG,
+262,ITBilly,Huynh,G,
+263,ITBilly,Huynh,UG,
+264,Graphics,I,G,
+265,Azim,Ibragimov,G,
+266,Azim,Ibragimov,UG,
+267,Raja,Ijlal Sultan,G,
+268,Raja,Ijlal Sultan,UG,
+269,Jaime,Imperial,G,imperialj@usf.edu
+270,Md,Imran Hossain,G,
+271,Sharma,Inas,UG,
+272,Aastha,Jakasania,UG,aasthaj@usf.edu
+273,Rahatul,Jannat,G,
+274,Jaedon,Jensen,G,
+275,Jaedon,Jenson,UG,
+276,Zhengyuan,Jiang,G,jz1@usf.edu
+277,Hasan,Jibon,G,
+278,Liza,Jivani,UG,
+279,Brendon,Johnson,G,brendon45@usf.edu
+280,Svensson,Jose,UG,
+281,Rajeev,Joshi,G,
+282,Rajeev,Joshi,UG,
+283,Maksoud,Josue,UG,
+284,Isfahan,Juboraj,UG,ijj@usf.edu
+285,Information,Junjie Xiong,G,
+286,Nusraat,Kabir,UG,nkabir@usf.edu
+287,Shahriar,Kabir Nahin,G,shahriarkabir@usf.edu
+288,Lakshmi,Kalyanam,G,
+289,Lakshmi,Kalyanam,UG,
+290,Kavya,Kalyanam,G,lakshmikavya@usf.edu
+291,Mahammed,Kamruzzaman,G,
+292,Abhiram,Kandiyana,G,
+293,Abhiram,Kandiyana,UG,
+294,Ramakrishna,Kanneganti,G,
+295,Rachit,Kansagra,G,
+296,Rachit,Kansagra,UG,
+297,Aghajani,Kaoutar,UG,
+298,Mihir,Karnani,G,
+299,Mihir,Karnani,UG,mkari@usf.edu
+300,Organization,Kasra Ahmadi,G,
+301,Keval,Kataria,G,keval4@usf.edu
+302,Vivekanandhan,Kathirvel,UG,vivekadhan@usf.edu
+303,Lakshmi,Kavya Kalyanam,G,
+304,Organization,Kejvi Cupa,G,
+305,Myles,Keller,G,
+306,Villa,Keth,G,
+307,Villa,Keth,UG,
+308,Anna,Khalus,UG,
+309,Akylbek,Khamitov,G,
+310,Zahran,Khan,UG,zahran@usf.edu
+311,Umar,Khan,G,
+312,Umar,Khan,UG,
+313,Abror,Khaytbaev,G,
+314,Abror,Khaytbaev,UG,
+315,Anna,Khlyzov,G,
+316,Anna,Khlyzov,UG,
+317,Parsa,Khorrami,G,parsak@usf.edu
+318,Parsa,Khorrami,UG,
+319,Structures,Kiarash,G,
+320,Marji,Kiarash,G,
+321,Sayde,King,G,
+322,Ethan,Kocses,G,ekocses@usf.edu
+323,Xiangfei,Kong,G,xiangfeikong@usf.edu
+324,Nicholas,Kovacs,G,imre@usf.edu
+325,Ben,Kreiger,G,
+326,Ben,Kreiger,UG,
+327,Banejamin,Kreiger,UG,
+328,Suraj,Kumar,G,
+329,Pavan,Kumar Mathamsetty,G,
+330,Shashank,Kumar Singh,G,
+331,Mahit,Kumpatla,G,
+332,Gautam,Kumpatla,G,
+333,Nayla,Labiba,G,
+334,Adriana,Ladera,G,
+335,Adriana,Ladera,UG,
+336,Kamruzzaman,Lakshmi,G,
+337,Joshi,Lakshmi,G,
+338,Kavya,Lakshmi Kalyanam,G,
+339,Kavya,Lakshmi Layanam,G,
+340,Trung,Lam,UG,ttlam14@usf.edu
+341,Gabriel,Laverghetta,G,glaverghetta@usf.edu
+342,Gabriel,Laverghetta,UG,
+343,Laza,Lazarevic,G,
+344,Lazar,Lazarevic,G,lazarlazarevic@usf.edu
+345,Vu,Le,G,
+346,Vu,Le,UG,
+347,Oanh,Le,UG,
+348,Yen,Le,UG,
+349,Chau,Le,G,
+350,Danh,Le,G,
+351,Tyree,Lewis,G,
+352,Haoxuan,Li,G,
+353,Haoxuan,Li,UG,
+354,Xiaowen,Li,G,
+355,Xiaowen,Li,UG,
+356,Jingjing,LI,G,jingjingli@usf.edu
+357,Junchen,Liu,G,junchen@usf.edu
+358,John,Liu,G,
+359,John,Liu,UG,
+360,Willam,Livengood,UG,
+361,Jose,Lopez Garrido,UG,
+362,Interaction,Lozano Wilson,G,
+363,Ng,Lugo,UG,
+364,Interaction,Luke Morreale,G,
+365,Jagadesh,Madhumithaa,UG,
+366,Shakil,Mahmud,G,
+367,Mariam,Mahmud,UG,mariam313@usf.edu
+368,Tung,Mai,G,
+369,Duong,Mai,UG,
+370,Augusta,Major,UG,
+371,Youssefl,Maksoud,UG,
+372,Youseff,Maksoud,UG,
+373,Youssef,Maksoud,UG,
+374,Sree,Mamidala,G,
+375,Santhoshi,Mamidala,G,
+376,Interaction,Manas,G,
+377,Moreale,Manas,G,
+378,Harshitha,Marichetty Sudhakar,G,hmarichettysudhakar@usf.edu
+379,Zaid,Marji,G,
+380,Zaid,Marji,UG,
+381,Christopher,Marte,G,
+382,Christopher,Marte,UG,
+383,Austin,Martin,UG,
+384,Anthony,Martini,G,
+385,Anthony,Martini,UG,
+386,John,Maurer,G,
+387,Divyansh,Maurya,UG,dm17@usf.edu
+388,Anthony,Mc Cofie,G,
+389,Anthony,McCofie,G,anthonymccofie@usf.edu
+390,Thiago,Medeiros,G,
+391,Thiago,Medeiros,UG,
+392,Thiago,Mederios,G,
+393,Thiago,Mederios,UG,
+394,Md.,Mehedi,G,
+395,Md,Mehedi,G,
+396,Aditya,Mehta,G,
+397,Alabi,Mehzaben Anisha,G,
+398,Alabi,Mehzabin Anisha,G,
+399,Suzi,Meldrum-Green,UG,
+400,Juan,Melo,UG,
+401,Felix,Mendez,UG,felixmendez@usf.edu
+402,Tuan,Minh Dao,UG,tuanminhdao@usf.edu
+403,Aseem,Mishra,UG,
+404,Assem,Mishra,G,
+405,Geometric,Modeling,G,
+406,Computing,Mohamed Bouzayene,G,
+407,Rawia,Mohammed,G,
+408,Rawia,Mohammed,UG,
+409,Parisa,Momeni,G,
+410,Parisa,Momeni,UG,
+411,Ocean,Monjur,G,omonjur@usf.edu
+412,Al,Monsur,UG,
+413,Sabrina,Moon,G,
+414,Hassan,Moon,G,
+415,Hassan,Moon,UG,
+416,Luke,Moreale,G,
+417,Luke,Morreale,G,
+418,Christopher,Morris,G,
+419,Mohamed,Mossad,G,
+420,Mohamed,Mossad,UG,
+421,Ademola,Muhammed,UG,
+422,Abduraufov,Muhannad,UG,
+423,Anil,Mumbuc,G,anilmumbuc@usf.edu
+424,Anil,Mumbuc,UG,
+425,Andrew,Musa,G,andrewmusa@usf.edu
+426,Md,Mushfiqul Islam,G,
+427,Lokambika,Muthu,UG,
+428,Nazeefa,Muzammil,G,nazeefamuzammil@usf.edu
+429,Violettee,Muzondi,G,
+430,Violettee,Muzondi,UG,
+431,Bardia,Nadimi,G,
+432,Bardia,Nadmi,G,
+433,Abdul,Nafeh,UG,
+434,Brian,Naklycky,UG,
+435,Nhat,Nam,UG,
+436,Brandon,Narvaez,UG,
+437,Ashley,Narvaez,UG,acnarvaez@usf.edu
+438,Luisa,Navarrete,UG,
+439,Luisa,Navarrette,G,
+440,Luisa,Navarrette,UG,
+441,Nishat,Nayla Labiba,G,
+442,Engineering,Neil Sambhu,G,
+443,Engineering,Neilesh Sambhu,G,
+444,Gil,Neto Olenscki,G,
+445,Aanthoni,Nevan Dsouza,G,
+446,Aanthoni,Nevan Dsouza,UG,
+447,Kin,NG Lugo,G,
+448,Amber,Nguyen,G,
+449,Amber,Nguyen,UG,ambernhungocnguyen@usf.edu
+450,Dang,Nguyen,G,
+451,Dang,Nguyen,UG,dang262@usf.edu
+452,Dalyla,Nguyen,G,
+453,Dalyla,Nguyen,UG,
+454,Dan,Nguyen,UG,
+455,Major,Nguyen,UG,
+456,Lilly,Nguyen,G,
+457,Thao,Nguyen,UG,hoangmai@usf.edu
+458,Nguyen,Nguyen,G,
+459,Misha,Nguyen,G,
+460,Misha,Nguyen,UG,
+461,Anh,Nguyen,UG,
+462,Hieu,Nguyen,G,hieuminhnguyen@usf.edu
+463,Hieu,Nguyen,UG,
+464,An,Nguyen,UG,
+465,Nhi,Nguyen,G,
+466,Nhi,Nguyen,UG,
+467,Development,Nhan Dang,G,
+468,Animesh,Nighojkar,G,
+469,Animesh,Nighojkar,UG,
+470,Firewalls,Nikolai Fetisov,G,
+471,Tech,Nishat,G,
+472,Faith,Nittala,UG,
+473,Saif,Nouma,G,saifeddinenouma@usf.edu
+474,Tara,Nourivandi,G,
+475,Tara,Nourivandi,UG,
+476,OFFT,OFF,G,
+477,OFFT,OFFManas,G,
+478,Thiago,Olabarriaga,UG,
+479,Sneha,Oladhri,G,
+480,Sneha,Oladhri,UG,
+481,Gustavo,Olenscki,G,
+482,Gustavo,Olenscki,UG,
+483,Gil,Olenscki,G,
+484,Neto,Olenscki,UG,
+485,Gil,Olenscki Neto,G,
+486,Kalyan,Castro de Oliveira,UG,kalyan34@usf.edu
+487,Dev,Ops,G,
+488,El,Ouazguiti,UG,
+489,Brandon,Oung,G,
+490,Brandon,Oung,UG,
+491,Srinija,Pagidyala,G,srinijapagidyala@usf.edu
+492,Sanjay,Pakalapait,G,
+493,Sanjay,Pakalapati,G,
+494,Deepey,Panchal,G,
+495,Deepey,Panchal,UG,
+496,Deepy,Panchal,G,
+497,Lavanya,Pande,UG,lavanyapande@usf.edu
+498,Jvalaj,Pandey,UG,jvalaj@usf.edu
+499,Bhuvan,Panikkaveettil,UG,
+500,Aggie,Park,UG,
+501,Niraj,Paspule,G,
+502,Niraj,Paspule,UG,
+503,Vraj,Patel,G,
+504,Vraj,Patel,UG,
+505,Daishak,Patel,G,
+506,Daishak,Patel,UG,
+507,Anubrat,Patnaik,UG,
+508,Krishbin,Paudel,G,krishbinpaudel@usf.edu
+509,Robert,Peterson,UG,
+510,Minh,Pham,G,
+511,Dang,Pham,UG,danghuupham@usf.edu
+512,Jessica,Pham,UG,jessicapham@usf.edu
+513,Tri,Pham,UG,ductripham@usf.edu
+514,Ridhima,Phatak,G,phatakr@usf.edu
+515,Samuel,Pike,UG,
+516,Neeraj,Pillai,UG,neerajpillai@usf.edu
+517,Maanasa,Poluparti,G,
+518,Maanasa,Poluparti,UG,
+519,Lahari,Poluparti,UG,
+520,Cooper,Poole,G,
+521,Cooper,Poole,UG,
+522,Satvik,Praveen,G,satvikpraveen@usf.edu
+523,Cameron,Prichard,UG,cameronpritchard@usf.edu
+524,Keshon,Primus,G,
+525,Cameron,Pritchard,UG,makramov@usf.edu
+526,Bekhruzjon,Pulatov,UG,bekhruzjonpulatov@usf.edu
+527,Deepak,Putta,UG,
+528,Animation,Qi Zheng,G,
+529,Lara,Radovanovic,UG,
+530,Jaime,Rafael Imperial,G,imperialj@usf.edu
+531,Fahim,Rahman,G,
+532,Fahim,Rahman,UG,
+533,Sefat,Rahman,G,
+534,Sefat,Rahman,UG,
+535,Dilshadur,Rahman,G,
+536,Abdur,Rahman,G,
+537,Abdur,Rahman Sharif,G,
+538,Venkata,Rahul Cherukuri,G,venkatarahulc@usf.edu
+539,Zaber,Raiyan Choudhury,UG,
+540,Fadlullah,Raji,G,
+541,Fadlullah,Raji,UG,
+542,Jawaad,Ramcharitar,UG,jawaadramcharitar@usf.edu
+543,Fiorella,Ratti,G,
+544,Fiorella,Ratti,UG,
+545,Mohammad,Ratul,G,mohammadratul@usf.edu
+546,Mohammad,Ratul Mahjabin,G,mohammadratul@usf.edu
+547,Training,Ravi Sharma,G,
+548,Development,Ravi Sharma,G,
+549,Training,Rawia Mohammed,G,
+550,Augmented,Reality,G,
+551,Disha,Reddy Anugu,UG,
+552,Nithish,Reddy Gade,G,shresthadatta@usf.edu
+553,Madison,Reslink,UG,mreslink@usf.edu
+554,Languages,Ricardo Digiovanni,G,
+555,Nemanja,Risteski,G,
+556,C,Risteski Nemanja,G,
+557,Imaging,Robinson Czajkowski,G,
+558,Justin,Rodney,UG,
+559,Lugo,Roldan,UG,
+560,Gilbert,Rotich,G,
+561,Gilbert,Rotich,UG,
+562,Varghese,Roy,G,
+563,Jason,Rudinsky,G,jsr22@usf.edu
+564,Jason,Rudinsky,UG,
+565,Sree,Rushitha,G,sreerushitha@usf.edu
+566,Sree,Rushitha Mamidala,G,
+567,Jeremy,Rutter,G,jeremyrutter@usf.edu
+568,Maxim,Ryabinov,UG,
+569,ML,Sabrina,G,
+570,Sakib,Sadman,G,
+571,Sakib,Sadman,UG,
+572,Md,Sadman Sakib,G,
+573,Ramos,Saenz,G,
+574,Somak,Saha,G,somaksaha@usf.edu
+575,Sudipa,Saha,G,saha134@usf.edu
+576,Sri,Sai,UG,
+577,Varun,Sai Raigir,G,
+578,Raaga,Sai Somedula,G,
+579,Raaga,Sai Somesula,G,
+580,Xiong,Sainath,G,
+581,Sadman,Sakib,G,
+582,David,Salgado Cortes,G,davids26@usf.edu
+583,Neilesh,Sambhu,G,nsambhu@usf.edu
+584,Neilesh,Sambhu,UG,
+585,Neil,Sambu,G,
+586,Manas,Sanjay Pakalapati,G,
+587,Islam,Sanjid,G,
+588,Uday,Sanku,G,
+589,Ausmita,Sarker,G,
+590,Structures,Satya,G,
+591,Sanku,Satya,G,
+592,Sri,Satya Indukuri,G,indukuri3@usf.edu
+593,Daniel,Sawyer,G,
+594,Daniel,Sawyer,UG,
+595,ML,Sayde King,G,
+596,Kiarash,Sedghi,G,
+597,Kiarash,Sedghi,UG,
+598,Hye,Seon Yi,G,
+599,Raed,Seraj,UG,
+600,Zhanna,Sergeeva,G,
+601,Zhanna,Sergeeva,UG,zsergeeva@usf.edu
+602,K.M.,Shadman Wadith,G,wadith@usf.edu
+603,Ahmed,Shahabaz,G,shahabaz@usf.edu
+604,Choudhury,Shahad,UG,
+605,Abu,Shanab,UG,
+606,Sai,Sharan Sripada,G,
+607,Ishaq,Sharfuddin,UG,ishaq17@usf.edu
+608,Bin,Sharif,G,
+609,Abdur,Sharif,G,
+610,Ravi,Sharma,G,
+611,Ravi,Sharma,UG,
+612,Aastha,Sharma,G,aasthasharma@usf.edu
+613,Mukund,Sharma,G,
+614,Mukund,Sharma,UG,
+615,Kumar,Shashwat,G,
+616,Anton,Shelelev,G,
+617,Yitong,Shen,G,shen202@usf.edu
+618,Anton,Shepelev,G,
+619,Anton,Shepelev,UG,
+620,Anton,Sheplev,G,
+621,Raman,Siddhant,UG,
+622,Da,Silva,G,
+623,Da,Silva,UG,
+624,Shashank,Singh,UG,
+625,Computing,SK,G,
+626,Sreeja,Sreekantan Nair,G,
+627,Sreeja,Sreekatan Nair,G,
+628,Vincent,Stankard,G,
+629,Vincent,Stankard,UG,
+630,Stephen,Steinle,G,
+631,Brandt,Stevenson,UG,
+632,Data,Structures,G,
+633,Arjan,Subedi,UG,arjansubedi@usf.edu
+634,Harshitha,Sudhakar,G,
+635,Ijlal,Sultan,G,
+636,Engineering,Susmitha Boyidapu,G,
+637,Jonathan,Svensson,UG,
+638,Parallel,Sys,G,
+639,TA_FirstName,TA_LastName,G,TA_Email
+640,Tasnim,Tabassum,G,tasnimtabassum@usf.edu
+641,Ratti,Tamayo,UG,
+642,Utkarsh,Tamrakar,G,
+643,KC,Tan,G,
+644,Youjian,Tang,G,tang24@usf.edu
+645,Patrick,Tanoeyjaya,UG,kevner@usf.edu
+646,Md,Taufeeq Uddin,G,
+647,PM,TBAT,G,
+648,Info,Tech,G,
+649,Derryk,Theberge,UG,
+650,Development,Thiago Olabarriaga,G,
+651,Ethan,Thompson,UG,ethanthompson@usf.edu
+652,Uthman,Tijani,G,
+653,Adesakin,Tijani,UG,
+654,Gabriel,Tormin,UG,
+655,Ralph,Toussaint,G,
+656,Ralph,Toussaint,UG,
+657,Dat,Tran,UG,dattran@usf.edu
+658,Phong,Tran,UG,phonghaitran@usf.edu
+659,Minh,Tran,UG,
+660,Kevin,Tran,UG,
+661,Dat,Troung,UG,dattruong@usf.edu
+662,Dat,Truong,G,
+663,Dat,Truong,UG,dattruong@usf.edu
+664,Tommy,Truong,G,
+665,Duong,Tung Mai,G,
+666,Doppalapudi,Uday,G,
+667,Satya,Uday Sanku,G,
+668,Hitesh,Ulhas Vaidya,G,
+669,Mirzo,Ulugbek Rustamov,UG,mrustamov@usf.edu
+670,Mobasshira,Urmi,G,
+671,Anelle,Utegen,UG,anelutegenova@usf.edu
+672,Kanneganti,Uthman,UG,
+673,Hitesh,Vaidya,G,
+674,Ulhas,Vaidya,UG,
+675,Nitesh,Vamshi Bommisetty,G,bn319@usf.edu
+676,Indu,Vellanki,UG,
+677,Mahit,Venkat,G,mahitvenkatgautam@usf.edu
+678,Vedanshi,Verma,UG,vverma@usf.edu
+679,Kenneth,Verzyl,G,kennethverzyl@usf.edu
+680,Sujal,Vijayaraghaavan,G,
+681,Sujal,Vijayaraghavan,G,
+682,Dmytro,Vitel,G,
+683,De,Viteri,G,
+684,Camila,Vizcaya,UG,
+685,Celina,Vo,UG,
+686,Chi,Vo,UG,
+687,Ahsan,Wahab,G,
+688,Jovani,Wahba,UG,jovaniwahba@usf.edu
+689,Hong,Wang,G,
+690,Jiaying,Wang,G,
+691,Jiaying,Wang,UG,
+692,Jiayi,Wang,G,
+693,Jiayi,Wang,UG,
+694,Jiaya,Wang,G,
+695,Jiaya,Wang,UG,
+696,Yiyi,Wang,G,yw22@usf.edu
+697,Yufan,Wang,G,yufanw@usf.edu
+698,Brennan,Ward,G,
+699,Kai,Wei,G,kwei@usf.edu
+700,Juan,Wilches,G,
+701,Lauren,Wilusz,UG,
+702,Ji,Won Bae,G,
+703,James,Wright,G,
+704,James,Wright,UG,
+705,Practice,Xiao Han,G,
+706,Junjie,Xiong,G,
+707,Junjie,Xiong,UG,
+708,Premanshu,Yadav,UG,
+709,Kousik,Yaganti,UG,
+710,Zahran,Yahia Khan,UG,
+711,Yuka,Yamamoto,G,
+712,Longhui,Ye,UG,
+713,Zihe,Ye,G,
+714,Zihe,Ye,UG,
+715,Troy,Yoakum,G,
+716,Mackenzie,Young,UG,
+717,Harshavardan,Yuvaraj,G,
+718,Harshavardan,Yuvaraj,UG,
+719,Malek,Zaben,UG,
+720,Khalus,Zaber,UG,
+721,Organization,Zach Hinnen,G,
+722,Md,Zahidul,G,sanjid@usf.edu
+723,Marji,Zaid,G,
+724,Marji,Zaid,UG,
+725,Maria,Zapata,G,mazapatamontano@usf.edu
+726,Maria,Zapata,UG,
+727,Zaima,Zarnaz,G,zaimazarnaz@usf.edu
+728,Chi,Zhang,G,chiz@usf.edu
+729,Chi,Zhang,UG,
+730,Ye,Zhang,G,
+731,Jingzhe,Zhang,G,
+732,Xiantao,Zhao,G,zhaox@usf.edu
+733,Qi,Zheng,UG,
+734,Jiefeng,Zhou,G,jiefeng@usf.edu
+735,Changjia,Zhu,G,
+736,Changjia,Zhu,G,changjiaz@usf.edu
